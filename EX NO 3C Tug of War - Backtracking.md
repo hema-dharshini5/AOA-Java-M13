@@ -1,5 +1,5 @@
-m - Backtracking.
-## DATE: 08.10.25
+m - Backtracking
+## DATE: 
 ## AIM:
 To write a Java program to for given constraints.
 Given an integer array nums, return true if you can partition the array into two subsets such that the sum of the elements in both subsets is equal or false otherwise.
@@ -26,8 +26,8 @@ Constraints:
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: HEMA DHARSHINI N
+Register Number: 212223220034
 */
 
 import java.util.Scanner;
