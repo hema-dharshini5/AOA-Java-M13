@@ -1,6 +1,6 @@
 
 # EX 3E Generate Permutations using Backtracking  Approach.
-## DATE: 08.10.25
+## DATE: 
 ## AIM:
 To write a Java program to for given constraints.
 Given an array nums of distinct integers, return all the possible Permutation. You can return the answer in any order.
@@ -19,8 +19,8 @@ For example:
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: HEMA DHARSHINI N
+Register Number: 212223220034
 */
 
 import java.util.*;
