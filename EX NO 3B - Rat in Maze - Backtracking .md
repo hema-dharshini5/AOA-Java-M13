@@ -1,6 +1,6 @@
 
 # EX 3B Rat in Maze- Backtracking 
-## DATE: 24.09.25
+## DATE: 19.12.26
 ## AIM:
 To write a Java program to for given constraints.
 here is a ball in a maze with empty spaces (represented as 0) and walls (represented as 1). The ball can go through the empty spaces by rolling up, down, left or right, but it won't stop rolling until hitting a wall. When the ball stops, it could choose the next direction.
@@ -25,8 +25,8 @@ Explanation: One possible way is : left -> down -> left -> down -> right -> down
 ```
 /*
 Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Developed by: HEMA DHARSHINI N
+Register Number: 212223220034
 */
 
 import java.util.*;
